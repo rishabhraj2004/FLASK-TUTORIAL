@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title> {% block totle %} MY website {% endblock %}</title>
+    <style>
+        body {font-family: Arial, Helvectica, Sans-serif; padding: 20px}
+        header {background: #333; color: #fff; padding: 10px 0; text-align: center}
+        footer {background: #a3d312; color: #fff; padding: 10px 0; text-align: center; position: fixed; bottom: 0; width: 100%}
+    </style>
+</head>
+<body>
+    <header>
+        <h2>my site</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">about</a>
+        </nav>
+    </header>
+
+
+    {% block content %}
+    {% endblock %}
+
+
+<footer>
+    <p>@2004 Coding TECHVIMAN GEC best it training and placement institute</p>
+</footer>
+</body>
+</html>

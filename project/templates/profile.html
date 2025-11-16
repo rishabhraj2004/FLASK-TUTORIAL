@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student profile</title>
+</head>
+<body>
+    <h1>Hello {{ name }}</h1>
+    {% if is_topper %}
+    <p>you are a topper very good</p>
+    {% else %}
+    <p>you need to work hard</p>
+    {% endif %}
+
+    <h3>your subjects</h3>
+    <ul>
+        {% for subjects in subjects %}
+        <li>{{ subjects }}</li>
+        {% endfor %}
+     </ul>
+    
+    
+</body>
+</html>

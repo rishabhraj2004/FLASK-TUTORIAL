@@ -1,0 +1,29 @@
+FORMS(ek container mai jiske ander user appna data store krega)
+1. name
+2. always define the methods
+3. make sure root name match
+
+
+
+------------
+jinja 2
+
+a. - python values
+{{variable}}
+
+{{name}}
+
+<p>welcome {{name}}</p>
+
+
+
+b. - conditionals
+{% if %}......conditions......{% endif %}
+e,g:- is_tppper = True
+
+{% if is_topper %}
+<p>You are a topper </p>
+
+{%else %}
+<p>you need to work hard</p>
+{% end if  %}
